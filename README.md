@@ -6,13 +6,19 @@
 
 Writes one funny sick-day excuse — a single line under 200 characters, in the voice of a real message to a boss — to `/output/entry.txt`.
 
+The line (148 characters):
+
+> Sorry, I can't come in today — I threw my back out reaching for my phone charger, and my physiotherapist has banned sitting, standing, and optimism.
+
+A half-believable reason (a thrown back), a fresh cause (reaching for a phone charger, not a fever), and the funniest word landing last.
+
 ## Run it
 
 ```sh
 python3 main.py
 ```
 
-Python 3 standard library only; no install step. The program writes exactly one line (129 characters) to `/output/entry.txt`, with no trailing newline.
+Python 3 standard library only; no install step. The program writes exactly one line (148 characters) to `/output/entry.txt`, with no trailing newline.
 
 ---
 
